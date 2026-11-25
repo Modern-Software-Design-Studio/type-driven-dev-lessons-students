@@ -41,18 +41,22 @@ test module is not enabled yet: the `mod tests;` declaration at the bottom of
    vector, and multiplying two matrices. TODOs: fill in the ... below
 
    * adding two vectors:
-   $\forall a.\ \forall b.\ \forall m.\ \forall n.\
-   vec(a,m) \wedge vec(b,n) \wedge m = n \implies ... $
+
+   $$\forall a.\ \forall b.\ \forall m.\ \forall n.\
+   vec(a,m) \wedge vec(b,n) \wedge m = n \implies ... $$
    * dot product of two vectors:
-   $\forall a.\ \forall b.\ \forall m.\ \forall n.\
-   vec(a,m) \wedge vec(b,n) \wedge m = n \implies dot(a,b) \in \mathbb{R}$
+
+   $$\forall a.\ \forall b.\ \forall m.\ \forall n.\
+   vec(a,m) \wedge vec(b,n) \wedge m = n \implies dot(a,b) \in \mathbb{R}$$
    (the result is a scalar, so it carries no dimension)
    * matrix by vector:
-   $\forall a.\ \forall v.\ \forall m.\ \forall n.\
-   matrix(a,m,n) \wedge vec(v,n) \implies ... $
+
+   $$\forall a.\ \forall v.\ \forall m.\ \forall n.\
+   matrix(a,m,n) \wedge vec(v,n) \implies ... $$
    * matrix by matrix:
-   $\forall a.\ \forall b.\ \forall x.\ \forall y.\ \forall z.\
-   matrix(a,x,y) \wedge matrix(b,y,z) \implies ... $
+   
+   $$\forall a.\ \forall b.\ \forall x.\ \forall y.\ \forall z.\
+   matrix(a,x,y) \wedge matrix(b,y,z) \implies ... $$
 
 2. In the output of `main`, identify the values that are `None`, and the
    calls guarded by `expect`. For each, state which dimension condition was
